@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>webpage</title>
+	<style>
+		body{
+			margin: 0px;
+			overflow-x:hidden;
+		}
+		.navbar{
+			display: flex;
+			align-items: center;
+			background-color:#3B9C9C;
+			padding:40px;
+			margin-bottom: 20px;
+			height: 150px;
+
+		}
+		*{
+			box-sizing: border-box;
+		}
+		.logo{
+			width:150px;
+			margin-left:15px;
+		}
+		.menu{
+			display: flex;
+			justify-content: center;
+			flex: 2;
+			gap: 50px;
+		}
+		.menu a {
+                font-size: 18px;
+                color: white;
+                }
+                .auth{
+                   	align-items: center;
+                	margin-right: 30px;
+                }
+                .auth a{
+                	color: white;
+                	font-style: bold;
+                	font-size: 16px;
+                }
+                             .about{
+                             	  display: flex;
+                             	  align-items: center;
+                             	  justify-content: center;
+                             	  gap: 40px;
+                             	  padding: 40px;
+                             	}
+                             	.about-text{
+                             		width: 40%;
+                             	}
+                             	.about-image img{
+                             		width: 400px;
+                             		height: 400px;
+                             		border-radius:80px 0px 80px 0;
+                             	}
+                             	footer{
+                                 display: flex;
+                                 background-color:lightgrey;
+                                 	padding: 15px;
+                                 	font-size:20px;
+                                  color: white;
+                                  justify-content: space-between;
+                                 } 
+                             	
+	</style>
+</head>
+<body>
+	<header class="navbar">
+		<img src="Amazon.png" alt="Amazon logo" class="logo">
+	    <nav class="menu">
+    		<a href="index.html">Home</a> 
+            <a href="about.html">About</a>
+             <a href="product.html">Product</a> 
+            <a href="Services.html">Services</a> 
+            <a href="contact.html">ContactUs</a>
+	    </nav>
+	    <div class="auth">
+	    	<a href="registration.html">New user</a>
+	    	<span> | </span>
+	    	<a href="index.html">Back</a>
+	    </div>
+	</header>
+	<main>
+  <section class="about">
+    
+    <div class="about-text">
+      <h1>ABOUT<br>US</h1>
+      <p>
+        Amazon is an American multinational technology company which focuses on e-commerce, cloud computing, and digital streaming. It has been referred to as "one of the most influential economic and cultural forces in the world",[1] and is one of the world's most valuable brands.[2] Amazon was founded by Jeff Bezos from his garage in Bellevue, Washington,[3] on July 5, 1994. Initially an online marketplace for books, it has expanded into a multitude of product categories: a strategy that has earned it the moniker The Everything Store.[4] It has multiple subsidiaries including Amazon Web Services (cloud computing), Zoox (autonomous vehicles), Kuiper Systems (satellite Internet), Amazon Lab126 (computer hardware R&D). Its other subsidiaries include Ring, Twitch, IMDb, MGM Holdings and Whole Foods Market.
+    </p>
+    </div>
+
+    <div class="about-image">
+      <img src="about.jpg" alt="About Amazon">
+    </div>
+
+  </section>
+</main>
+<footer>
+      	<p>@2023</p>
+      	<p>SiteMap|PrivacyPolicy | Terms of Use|Terms & Condition</p>
+      </footer>
+
+</body>
+</html>

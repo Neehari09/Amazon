@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Single Webpage</title>
+	<style>
+		header{
+			 background-color:darkblue;
+             color: white;
+             padding: 20px;
+             text-align: center;
+		     }
+		     nav{
+		     	 background-color: lightpink;
+                 padding: 5px;
+                 text-align: center;
+                }
+                nav a{
+                	
+                	 color: white;
+                     margin:0 10px;
+                     text-decoration:center;
+                     font-weight: bold;
+                     }
+                     .about-img{
+                    width: 500px;
+                    height:150px;
+                    }
+
+                     section{
+                     	padding: 5px;
+                        background-color: white;
+                        margin: 15px;
+                        border-radius: 5px;
+                        }
+                        h2 {
+
+                        color: darkgreen;
+                           }
+
+                            footer {
+                            	background-color:brown;
+                                color: white;
+                                text-align: center;
+                                padding: 20px;
+                                }
+	</style>
+</head>
+<body>
+	<header>
+	<h1 align="center">ST.MARY'S GROUP OF INSTITUTIONS</h1>
+	<p align="center">Affilated to JNTU|Approved by AICTE</p>
+</header>
+    <nav>
+    	<p align="center">
+    		<a href="#about">About</a> |
+            <a href="#courses">Courses</a> |
+            <a href="#admissions">Admissions</a> |
+            <a href="#contact">Contact</a>
+        </p>
+	</nav>
+	<main>
+        <section id="about">
+            <h2>About</h2>
+		<table width="100%">
+        <tr>
+        <td width="75%">
+            <p>
+            ABC Engineering College provides quality technical education with experienced faculty
+            and good infrastructure. It provides undergraduate and postgraduate programs in
+            engineering, management, and other disciplines. The institution is affiliated with
+            recognized universities and approved by AICTE. It focuses on academic excellence,
+            skill development, and overall student growth.
+            </p>
+        </td>
+
+        <td align="right">
+            <img src="college.jpg" alt="College Image" class="about-img">
+        </td>
+        </tr>
+        </table>
+        </section>
+
+
+        <!---COURSE OFFERED--->
+
+
+    <section id="courses">
+      <h2>Courses Offered</h2>
+      <table border="1">
+        <tr>
+          <th>Course</th>
+          <th>Duration</th>
+          <th>Intake</th>
+        </tr>
+        <tr>
+          <td>B.Tech - CSE</td>
+          <td>4 Years</td>
+          <td>180</td>
+        </tr>
+        <tr>
+          <td>B.Tech - ECE</td>
+          <td>4 Years</td>
+          <td>120</td>
+        </tr>
+        <tr>
+          <td>B.Tech - EEE</td>
+          <td>4 Years</td>
+          <td>60</td>
+        </tr>
+      </table>
+    </section>
+
+    <!--- STUDENT REGISTRATION FORM---->
+    <section id="admissions">
+    	<h2>Student Registration Form</h2>
+    	<form>
+    		<table border="1">
+
+    			<tr>
+    				<td>Name</td>
+                    <td><input type="text"></td>
+                </tr>
+                <tr>
+    				<td>Roll Number</td>
+                    <td><input value="22D01A0501" readonly = readonly type="text"></td>
+                </tr>
+                <tr>
+    				<td>Email</td>
+                    <td><input type="email" required></td>
+                </tr>
+                <tr>
+    				<td>Mobile</td>
+                    <td><input type="tel" pattern="[6-9]{1}[0-9]{9}" title="Enter a Indian Mobile  Number Starting Always 6-9" minlength="10" maxlength="10"></td>
+                </tr>
+                <tr>
+    				<td>Gender</td>
+                    <td><input type="radio" name="gender">Male
+                    	<input type="radio" name="gender">Female
+                    </td>
+                </tr>
+                <tr>
+                	<td>course</td>
+                	<td>
+                		<select>
+                			<option>CSE</option>
+                	        <option>EEE</option>
+                	        <option>ECE</option>
+                	        <option>AIML</option>
+                	        <option>AIDS</option>
+                	    </select>
+                	</td>
+                </tr>
+                <tr>
+                	<td>Address</td>
+                	<td><textarea rows="3" cols="25"></textarea></td>
+                </tr>
+                <tr>
+                	<td colspan="2" align="center">
+                		<input type="submit" value="Register">
+                		<input type="reset" value="Clear">
+                    </td>
+                </tr>
+            </table>
+    	</form>
+    </section>
+
+    <!------CONTACT US---->
+    <section id="contact">
+    	<h2>Contact Us</h2>
+    	<p>Email: enquiry@stmarysgroup.com</p>
+    	<p>Phone: +91 90104 55590 / 91 / 92</p>
+        <p>Address: Hyderabad, Telangana</p>
+    </section>
+</main>
+
+  <footer>
+    <p align="center">© 2026 St.Mary's Engineering College</p>
+  </footer>
+
+</body>
+</html>

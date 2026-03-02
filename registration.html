@@ -1,0 +1,136 @@
+<html>
+<head>
+	<title>AMAZON WEBPAGE</title>
+	<style>
+		body{
+			margin: 0px;
+			overflow-x:hidden;
+		}
+		.navbar{
+			display: flex;
+			align-items: center;
+			background-color:#3B9C9C;
+			padding:40px;
+			margin-bottom: 20px;
+			height: 150px;
+
+		}
+		*{
+			box-sizing: border-box;
+		}
+		.logo{
+			width:150px;
+			margin-left:15px;
+		}
+		.menu{
+			display: flex;
+			justify-content: center;
+			flex: 2;
+			gap: 50px;
+		}
+		.menu a {
+                font-size: 18px;
+                color: white;
+                }
+                .auth{
+                   	align-items: center;
+                	margin-right: 30px;
+                }
+                .auth a{
+                	color: white;
+                	font-style: bold;
+                	font-size: 16px;
+                }
+                main{
+                	display: flex;
+                	justify-content: center;
+                	margin-top: 60px;
+                	margin-bottom: 30px;
+
+                }
+                
+                main div{
+                	border: 5px solid black;
+                	padding: 40px 60px 10px;
+                	width: 600px;
+                	text-align: center;
+                }
+                h1{
+                  margin:-60px auto 5px;
+                  background:white;
+                  display:inline-block;
+                   padding:0 12px;
+                 }
+
+                label{
+                	display: inline-block;
+                	width: 140px;
+                	vertical-align:middle;
+                }
+                input,textarea{
+                	width: 200px;
+                	margin: 6px 0;
+                	padding: 4px;
+                	border-radius: 20px;
+                }
+                .btns{
+                    text-align: center;
+                   margin-top: 5px;
+                   border: none;
+                    }
+
+                
+
+               button{
+                    padding:8px 25px;
+                    border-radius:20px;
+                    background:#ff6b6b;
+                    border: none;
+               }
+
+
+    </style>
+</head>
+<body>
+	<header class="navbar">
+		<img src="Amazon.png" alt="Amazon logo" class="logo">
+	    <nav class="menu">
+    		<a href="index.html">Home</a> 
+            <a href="about.html">About</a>
+             <a href="product.html">Product</a> 
+            <a href="Services.html">Services</a> 
+            <a href="contact.html">ContactUs</a>
+	    </nav>
+	    <div class="auth">
+	    	<a href="login.html">Login</a>
+	    	<span> | </span>
+	    	<a href="index.html">Back</a>
+	    </div>
+	</header>
+	<main>
+		<div>
+			<h1>Registration Form</h1>
+			<form>
+				<label>First Name</label>
+				<input type="text" placeholder="first Name">
+				<label>Second Name</label>
+				<input type="text" placeholder="second Name">
+				<label>Email</label>
+				<input type="email" placeholder="first Name">
+				<label>Password</label>
+				<input type="password" placeholder="password">
+				<label> confirm-Password</label>
+				<input type="password" placeholder="confirm-password">
+				<label>Mobile Number</label>
+				<select><option>+91</option></select>
+				<input type="tel" pattern="[6-9]{1}[0-9]{9}"title="Enter a Indian Mobile  Number Starting Always 6-9" minlength="10" maxlength="10" placeholder="Mobile Number">
+				<label>Adress</label>
+				<textarea placeholder="Adress"></textarea>
+			   <div class="btns"><button type="submit">Submit</button>
+				<button type="reset">Reset</button></div>
+			
+			</form>
+		</div>
+	</main>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>webpage</title>
+	<style>
+		body{
+			margin: 0px;
+			overflow-x:hidden;
+		}
+		.navbar{
+			display: flex;
+			align-items: center;
+			background-color:#3B9C9C;
+			padding:40px;
+			margin-bottom: 20px;
+			height: 150px;
+
+		}
+		*{
+			box-sizing: border-box;
+		}
+		.logo{
+			width:150px;
+			margin-left:15px;
+		}
+		.menu{
+			display: flex;
+			justify-content: center;
+			flex: 2;
+			gap: 50px;
+		}
+		.menu a {
+                font-size: 18px;
+                color: white;
+                }
+                .auth{
+                   	align-items: center;
+                	margin-right: 30px;
+                }
+                .auth a{
+                	color: white;
+                	font-style: bold;
+                	font-size: 16px;
+                }
+                .contact{
+                        display: flex;
+                        padding: 40px;
+                        gap: 40px;
+                        }
+
+                         .map{
+                            width: 50%;
+                          }
+     
+                        .form-box{
+                               width: 40%;
+                               }
+
+                           input, select, textarea{
+                              width: 100%;
+                              margin: 5px 0;
+                               }
+
+                             textarea{
+                                  height: 80px;
+                                 }
+                                 footer{
+                                 display: flex;
+                                 background-color:lightgrey;
+                                 	padding: 15px;
+                                 	font-size:20px;
+                                  color: white;
+                                  justify-content: space-between;
+                                 }
+
+
+    </style>
+</head>
+<body>
+	<header class="navbar">
+		<img src="Amazon.png" alt="Amazon logo" class="logo">
+	    <nav class="menu">
+    		<a href="index.html">Home</a> 
+            <a href="about.html">About</a> 
+            <a href="product.html">Product</a>
+            <a href="services.html">Services</a> 
+            <a href="contact.html">Contact Us</a>
+	    </nav>
+	    <div class="auth">
+	    	<a href="registration.html">New User</a>
+	    	<span> | </span>
+	    	<a href="index.html">Back</a>
+	    </div>
+	</header>
+	<main>
+			<section class="contact us">
+  <div class="map">
+    <iframe 
+      src="https://www.google.com/maps?q=Hyderabad&output=embed"
+      width="100%" 
+      height="350"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </div>
+
+  <div class="form-box">
+    <form>
+      <label>Name</label>
+      <input type="text" placeholder="fullname">
+
+      <label>Email</label>
+      <input type="email" placeholder="E_mail">
+
+      <label>Subject</label>
+      <select>
+        <option>select</option>
+        <option>Product problem</option>
+        <option>Transaction problem</option>
+        <option>Account problem</option>
+        <option>Others</option>
+      </select>
+
+      <label>Message</label>
+      <textarea placeholder="write your problem"></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+      </section>
+      </main>
+      <footer>
+      	<p>@2023</p>
+      	<p>SiteMap|PrivacyPolicy | Terms of Use|Terms & Condition</p>
+      </footer>
+	
+</body>
+</html>

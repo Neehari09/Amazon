@@ -1,0 +1,107 @@
+<html>
+<head>
+	<title>AMAZON WEBPAGE</title>
+	<style>
+		body{
+			margin: 0px;
+			overflow-x:hidden;
+		}
+		.navbar{
+			display: flex;
+			align-items: center;
+			background-color:#3B9C9C;
+			padding:40px;
+			margin-bottom: 20px;
+			height: 150px;
+
+		}
+		*{
+			box-sizing: border-box;
+		}
+		.logo{
+			width:150px;
+			margin-left:15px;
+		}
+		.menu{
+			display: flex;
+			justify-content: center;
+			flex: 2;
+			gap: 50px;
+		}
+		.menu a {
+                font-size: 18px;
+                color: white;
+                }
+                .auth{
+                   	align-items: center;
+                	margin-right: 30px;
+                }
+                .auth a{
+                	color: white;
+                	font-style: bold;
+                	font-size: 16px;
+                }
+                
+                main{
+	                display: flex;
+	                 justify-content: center;
+	                 align-items: center;
+	                 height: 80vh;
+	                 background-color:darkgrey;
+                     }
+
+                .form-box{
+                	padding:30px;
+                	width: 300px;
+                	text-align: center;
+                	border: 2px solid black;
+                	
+                }
+                label{
+                	display: block;
+                	margin-top: 8px;
+                }
+                input{
+                	width: 100%;
+                	padding: 5px;
+                }
+                button{
+                	margin-top:15px;
+                	padding: 5px;
+                	background-color: lightpink;
+                	border-radius: 20px;
+                }
+        </style>
+</head>
+<body>
+	<header class="navbar">
+		<img src="Amazon.png" alt="Amazon logo" class="logo">
+	    <nav class="menu">
+    		<a href="index.html">Home</a> 
+            <a href="about.html">About</a>
+             <a href="product.html">Product</a> 
+            <a href="Services.html">Services</a> 
+            <a href="contact.html">ContactUs</a>
+	    </nav>
+	    <div class="auth">
+	    	<a href="registration.html">New User</a>
+	    	<span> | </span>
+	    	<a href="index.html">Back</a>
+	    </div>
+	</header>
+	<main>
+		<div class="form-box">
+	    <h1>LOGIN FORM</h1>
+	<form>
+      <label><b>USERID:</b></label>
+      <input type="email" placeholder="user-name@gmail.com">
+      <label><b>PASSWORD:</b></label>
+      <input type="password" placeholder="password">
+      <button type="submit">submit</button>
+      <button type="reset">Reset</button>
+
+  </form>
+</div>
+	</main>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>webpage</title>
+	<style>
+		body{
+			margin: 0px;
+			overflow-x:hidden;
+		}
+		.navbar{
+			display: flex;
+			align-items: center;
+			background-color:#3B9C9C;
+			padding:40px;
+			margin-bottom: 20px;
+			height: 150px;
+
+		}
+		*{
+			box-sizing: border-box;
+		}
+		.logo{
+			width:150px;
+			margin-left:15px;
+		}
+		.menu{
+			display: flex;
+			justify-content: center;
+			flex: 2;
+			gap: 50px;
+		}
+		.menu a {
+                font-size: 18px;
+                color: white;
+                }
+                .auth{
+                   	align-items: center;
+                	margin-right: 30px;
+                }
+                .auth a{
+                	color: white;
+                	font-style: bold;
+                	font-size: 16px;
+                }
+
+                .service{
+                        display: flex;
+                        align-items: center;
+                        gap: 80px;
+                        padding: 40px;
+                        font-size: 40px;
+                        background-color: lavender;
+                        }
+
+            .service img{
+                        width: 600px;
+                       border-radius: 25px;
+                        }
+
+                .service.reverse{
+                            flex-direction: row-reverse;
+                            background-color: lavender;
+                              }
+                              footer{
+                                 display: flex;
+                                 background-color:lightgrey;
+                                 	padding: 15px;
+                                 	font-size:20px;
+                                  color: white;
+                                  justify-content: space-between;
+                                 } 
+    </style>
+</head>
+<body>
+	<header class="navbar">
+		<img src="Amazon.png" alt="Amazon logo" class="logo">
+	    <nav class="menu">
+    		<a href="index.html">Home</a> 
+            <a href="about.html">About</a> 
+            <a href="product.html">Product</a>
+            <a href="Services.html">Services</a> 
+            <a href="contact.html">ContactUs</a>
+	    </nav>
+	    <div class="auth">
+	    	<a href="registration.html">New User</a>
+	    	<span> | </span>
+	    	<a href="index.html">Back</a>
+	    </div>
+	</header>
+	<main>
+		
+			<section class="service">
+                <img src="delivery.jpg" alt="Delivery Service">
+                <h2>A delivery, Order or return</h2>
+            </section>
+            <section class="service reverse">
+                     <img src="Privacy.jpg" alt="Security">
+                     <h2>Address, Security & Privacy</h2>
+            </section>
+             <section class="service">
+                     <img src="Cards.jpg" alt="Payments">
+                     <h2>Payments, Charges & Gift Cards</h2>
+            </section>
+             <section class="service reverse">
+                    <img src="somthing.jpg" alt="Something-Else">
+                    <h2>Something-Else</h2>
+
+            </section>
+	</main>
+	<footer>
+      	<p>@2023</p>
+      	<p>SiteMap|PrivacyPolicy | Terms of Use|Terms & Condition</p>
+      </footer>
+
+</body>
+</html>
